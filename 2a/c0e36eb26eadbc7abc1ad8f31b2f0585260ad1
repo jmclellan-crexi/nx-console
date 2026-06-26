@@ -1,0 +1,27 @@
+libs/vscode/nx-project-view/src/lib/views/nx-project-tree-view.spec.ts
+  s_879fad8f089fd8::t_56ee86648a7988 1-82
+libs/vscode/nx-project-view/jest.config.cts
+  s_879fad8f089fd8::t_29af2050b11348 1-5
+libs/vscode/nx-project-view/tsconfig.json
+  s_879fad8f089fd8::t_97adc5ded86ee3 8-10
+libs/vscode/nx-project-view/tsconfig.lib.json
+  s_879fad8f089fd8::t_76ccf74a601873 9-17
+libs/vscode/nx-project-view/tsconfig.spec.json
+  s_879fad8f089fd8::t_d0c0a565848ec9 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "2ac0e36eb26eadbc7abc1ad8f31b2f0585260ad1",
+  "prompts": {},
+  "sessions": {
+    "s_879fad8f089fd8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3f24973-ccb2-49c1-8b39-014af2cb856d",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Justin McLellan <jmclellan-crexi@users.noreply.github.com>"
+    }
+  }
+}
